@@ -1,6 +1,6 @@
 # 凡人修仙传 · 防剧透百科
 
-[打开凡人百科](https://yeah-ger.github.io/) ｜ [观看动画](https://www.bilibili.com/bangumi/play/ss28747)
+[打开凡人百科](https://yeah-ger.github.io/fanren-baike/) ｜ [观看动画](https://www.bilibili.com/bangumi/play/ss28747)
 
 这是一部按动画进度整理的非官方中文百科。想找回某一集的线索，可以从「前情回顾」开始。想弄清人物之间的关系，可以搜索姓名、势力或功法，打开词条后沿「相关词条」继续阅读。
 
